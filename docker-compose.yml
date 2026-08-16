@@ -1,0 +1,9 @@
+services:
+  book-catalog-api:
+    build: .
+    image: book-catalog-api:latest
+    container_name: book-catalog-api
+    ports:
+      - "8080:8080"
+    environment:
+      - SPRING_APPLICATION_NAME=book-catalog-api
